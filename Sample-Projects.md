@@ -1,4 +1,6 @@
-There is ONE BRANCH PER PROJECT!
+There is ONE BRANCH PER PROJECT!  
+Clone the repo and switch branches.  
+
 ### Dodge the creeps (original Godot Tutorial)
 
 ### Pacman clone
