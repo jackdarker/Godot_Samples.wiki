@@ -19,3 +19,7 @@ Lets assume you want to create animated character:
 * if you now move a bone around in the scene-editor, the connected polygon should follow
 
 ### Create animation
+* add AnimationPlayer to your character, check that its root node is set to your scenes root
+* click on animation below editorview
+* there click on animation-> new and give your animation a name
+
