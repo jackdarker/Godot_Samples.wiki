@@ -4,16 +4,16 @@ Here you can find some notes about what I learned in Godot.
 
 This Repo contains several [Sample-Projects](Sample-Projects). They build one each other not in terms of code but knowedge.
 
-[Setting-up-Godot.html](Setting-up-Godot)
+[Setting-up-Godot](Setting-up-Godot)
 
-[Objects,-Signals-and-other.html](Objects,-Signals-and-other)
+[Objects,-Signals-and-other](Objects,-Signals-and-other)
 
-[Working-with-assets.html](Working-with-assets)
+[Working-with-assets](Working-with-assets)
 
-[Collision.html](Collision)
+[Collision](Collision)
 
-[Skelettal-Animation.html](Skelettal-Animation)
+[Skelettal-Animation](Skelettal-Animation)
 
-[Creating-UI.html](Creating-UI)
+[Creating-UI](Creating-UI)
 
-[Exporting-the-game.html](Exporting-the-game)
+[Exporting-the-game](Exporting-the-game)
