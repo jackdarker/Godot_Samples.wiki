@@ -4,4 +4,4 @@ Here you can find some notes about what I learned in Godot.
 
 This Repo contains several [Sample-Projects](Sample-Projects). They build one each other not in terms of code but knowedge.
 
-[Exporting-the-game](Exporting-the-game.html)
+[Exporting-the-game.html](Exporting-the-game)
