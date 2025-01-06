@@ -16,4 +16,4 @@ This Repo contains several [Sample-Projects](Sample-Projects). They build one ea
 
 [Creating-UI.html](Creating-UI)
 
-[Exporting-the-game.html](Exporting the game)
+[Exporting-the-game.html](Exporting-the-game)
