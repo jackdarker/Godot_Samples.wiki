@@ -43,6 +43,8 @@ Polygon2D has, other then sprites, the possibility to make use of skeletons dire
 You can also animate node-properties (transform,...) by pressing the key-symbol next to their value.  
 
 ## Animation Blending with AnimationTree
+**Attention! ** For some reason you cannot edit animations (changing position,rotation of bones) if those animations are used in AnimationTree. You have to set active-property of the AnimationTree to false and activate it in code to be usable in game.  
+
 * add AnimationTree and assign AnimationPlayer to it
 * set Tree-Root to AnimationNodeBlendTree
 * below editorview open AnimationTree-Tab
