@@ -9,3 +9,13 @@
 `$TimerBonus.timeout.connect(Callable(self , "setBonus").bind(1))`  
 or  
 `$TimerBonus.timeout.connect(func():self.setBonus(1))`  
+
+## groups
+* You can assign a node to one or more groups and detect in code if a generla node is member of this group:
+`body.is_in_group("Enemy")`  
+* group-assignment is done in groups-list on the page where also signals are assigned, not in the Inspector
+
+## metadata
+* similiar to group, you can assign metadata-attributes to a node
+`var faction:int=body.get_meta("faction",0)`  
+* use the inspector to define attributes
