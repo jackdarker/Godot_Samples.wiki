@@ -31,6 +31,13 @@ TODO
 
 TODO -->  
 
+### 2D Pixel Sidescroller Shooter
+* Parallax Backgrounds
+* waves of enemies
+* large bosses with damageable bodyparts
+* visual effects (sparks, explosion, laser)
+* shop-screen for upgrades
+
 ### 2D Pixel/COA JumpnRun
 * Physics/Gravity
 * Scrolling Levels
