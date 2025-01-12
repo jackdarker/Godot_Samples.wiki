@@ -1,6 +1,9 @@
-## Using Yogoda-ZoneLoadingSystem
+## Using Yogoda-ZoneLoadingSystem to splitup large worlds 
 
-See [ZoneLoadingSystem](https://github.com/Yogoda/ZoneLoadingSystem/tree/master)
+See [ZoneLoadingSystem](https://github.com/Yogoda/ZoneLoadingSystem/tree/master)  
+
+* split a large world in smaller zones
+* zones are loaded in background-loader; with proper design they are loaded without loading-screen
 
 HowTo use:  
 1. 
